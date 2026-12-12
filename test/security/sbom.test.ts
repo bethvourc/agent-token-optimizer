@@ -22,10 +22,12 @@ describe("workspace SBOM", () => {
     };
 
     expect(componentVersion(sbom, "@modelcontextprotocol/sdk")).toBe("1.32.2");
-    expect(componentVersion(sbom, "@hono/node-server")).toBe("2.0.10");
-    expect(componentVersion(sbom, "fast-uri")).toBe("3.1.8");
-    expect(componentVersion(sbom, "hono")).toBe("4.13.13");
+    expect(componentVersion(sbom, "@hono/node-server")).toBe("2.1.6");
+    expect(componentVersion(sbom, "fast-uri")).toBe("3.1.9");
+    expect(componentVersion(sbom, "hono")).toBe("4.13.16");
     expect(componentVersion(sbom, "ip-address")).toBe("10.7.4");
+    expect(componentVersion(sbom, "cross-spawn")).toBe("7.1.1");
+    expect(componentVersion(sbom, "qs")).toBe("6.16.1");
   });
 });
 
