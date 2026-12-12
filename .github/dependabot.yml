@@ -1,9 +1,12 @@
 version: 2
+# Only suggest releases at least two weeks old.
 updates:
   - package-ecosystem: npm
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 14
     open-pull-requests-limit: 5
     groups:
       npm-minor-and-patch:
@@ -14,4 +17,6 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    cooldown:
+      default-days: 14
     open-pull-requests-limit: 5
