@@ -42,7 +42,8 @@ automatically.
 
 ## Setup
 
-Use Node.js 22.13 or newer and pnpm 10.33.2.
+Use Node.js 22.13 or newer and pnpm 10.33.2. The repository's `.nvmrc` pins the CI Node
+version, so `nvm use` (or any tool that reads `.nvmrc`) selects it.
 
 ```sh
 corepack enable
