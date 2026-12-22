@@ -28,7 +28,7 @@
       "proxy-addr": "2.0.8",
       "qs": "6.16.1",
       "source-map-js": "1.2.2",
-      "vite": "7.3.7"
+      "vite": "7.3.8"
     }
   },
   "scripts": {
