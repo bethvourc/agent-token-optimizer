@@ -32,6 +32,12 @@ All notable user-visible changes are recorded here.
 - All workspace packages are private and CI validates public readiness.
 - The supported runtime is Node.js 22.13 or newer.
 
+### Security
+
+- Pinned patched versions of `cross-spawn`, `hono`, `@hono/node-server`, `fast-uri`, and
+  `qs`, which are pulled in through the MCP SDK, so `pnpm audit:prod` reports no known
+  vulnerabilities.
+
 ### Removed
 
 - npm publication automation, remote installer wrappers, changesets, duplicate skills,
